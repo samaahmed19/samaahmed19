@@ -10,7 +10,7 @@
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 ### 💻 Languages
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
@@ -42,7 +42,7 @@
 - Salah & Nafl tracker
 - Tasbeeh with breathing animation
 - Duas & Quran browsing  
-🛠 **Kotlin – Jetpack Compose – Room – MVVM**
+ **Kotlin – Jetpack Compose – Room – MVVM**
 
 ---
 
